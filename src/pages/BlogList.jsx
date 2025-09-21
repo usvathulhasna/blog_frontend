@@ -44,7 +44,7 @@ const BlogList = () => {
       if (!token) return setMessage("You must be logged in to add a blog.");
 
       await axios.post(
-        `${Api}/api/blogs/`,
+        `${Api}/api/blogs/create/`,
         blogForm,
         { headers: { Authorization: `Bearer ${token}` } }
       );
